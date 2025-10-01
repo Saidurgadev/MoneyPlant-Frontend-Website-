@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:opsz,wght@48..144,400..700&display=swap');
+@import "tailwindcss";
+
+
+
+* {
+  font-family: 'Inter', sans-serif;
+
+}
+h1 ,h3 ,h2{
+
+      font-family:  'cabinet grotesk';
+}
+
+button,
+a,
+li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Optional: remove default focus outline */
+button:focus,
+a:focus,
+li:focus {
+  outline: none;
+}
