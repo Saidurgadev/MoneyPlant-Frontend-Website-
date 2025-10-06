@@ -54,7 +54,7 @@ const Traders = () => {
               className="w-24 h-24 sm:w-28 sm:h-28 md:w-40 md:h-40 lg:w-56 lg:h-56 xl:w-72 xl:h-72 
                          rounded-full overflow-hidden shadow-lg"
             >
-              <img
+              <Image
                 src={img}
                 alt={`Trader ${index + 1}`}
                 className="w-full h-full object-cover"
@@ -63,7 +63,7 @@ const Traders = () => {
           ))}
 
           {/* Center Image */}
-          <img
+          <Image
             src={Subtract}
             alt="Center Trader"
             className="absolute inset-0 m-auto 
@@ -134,7 +134,7 @@ const Traders = () => {
                 </div>
 
                 {/* Logo */}
-                <img
+                <Image
                   src={tradingStar}
                   alt="Trader Logo"
                   className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 object-contain"

@@ -1,6 +1,6 @@
 
 import React, { memo } from "react";
-import { ColorTheme, CopyrightStyles, DisplayMode, Locales } from "./index";
+import { ColorTheme, DisplayMode, Locales } from "./index";
 // import Copyright from "./Copyright";
 import Widget from "./widget";
 
@@ -17,10 +17,7 @@ export interface TickerTapeProps {
     largeChartUrl?: string;
     displayMode?: DisplayMode;
     locale?: Locales;
-
     children?: never;
-
-    copyrightStyles?: CopyrightStyles;
 }
 
 const defaultSymbols: TickerTapeSymbol[] = [
@@ -54,7 +51,6 @@ const TickerTape: React.FC<TickerTapeProps> = ({
     largeChartUrl = undefined,
     displayMode = "adaptive",
     locale = "en",
-    copyrightStyles,
     ...props
 }) => {
     return (

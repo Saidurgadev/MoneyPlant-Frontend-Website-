@@ -1,3 +1,4 @@
+import Image from "next/image";
 import React from "react";
 
 const Footer = () => {
@@ -61,12 +62,14 @@ const Footer = () => {
 
       {/* Right Content (1/4) */}
         <div className="lg:col-span-1 flex justify-center lg:justify-end px-6 md:px-12 lg:px-0">
-          <img
+          <Image
             src='/exchangeTrading.svg'
             alt="Disclaimer Illustration"
             className="object-contain opacity-100 
                        w-[250px] sm:w-[320px] md:w-[380px] lg:w-[420px] xl:w-[462px] 
                        h-auto max-h-[449px]"
+            width={462}
+            height={449}
           />
         </div>
       </div>

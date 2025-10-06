@@ -1,6 +1,4 @@
-
-import stampImage from "../assets/Images/stamp.svg";
-import mwaliLogo from "../assets/Images/mwali.svg";
+import Image from "next/image";
 
 // 🔹 Reusable Button Component
 const ThemedButton = ({ label } : { label: string }) => {
@@ -18,7 +16,7 @@ export const LicenseSection = () => {
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="relative bg-white rounded-lg shadow-lg max-w-5xl w-full p-8 md:p-12">
         {/* Stamp Image */}
-        <img
+        <Image
           src='/stamp.svg'
           alt="Stamp"
           className="
@@ -30,6 +28,8 @@ export const LicenseSection = () => {
             h-auto -top-30 left-68
             rotate-[-3.76deg]
           "
+          width={336}
+          height={336}
         />
 
         {/* Middle Section */}
@@ -50,10 +50,12 @@ export const LicenseSection = () => {
 
           {/* Right Side - Logo */}
           <div className="flex-1 flex justify-center md:justify-end">
-            <img
+            <Image
               src='/mwali.svg'
               alt="Mwali Logo"
               className="w-[194px] h-[301px] object-contain"
+              width={194}
+              height={301}
             />
           </div>
         </div>

@@ -1,6 +1,7 @@
 import React from "react";
 import { HandUpIcon } from "../icons/HandUpIcon";
 import { StarIcon } from "../icons/StarIcon";
+import Image from "next/image";
 export const AnalyticSection = () => {
   const marketCategories = [
     { label: "Forex" },
@@ -63,12 +64,14 @@ export const AnalyticSection = () => {
             </p>
             {/* Analytics Image */}
             <div className="flex justify-center items-center flex-grow">
-              <img
+              <Image
                 src="/analyticImage.svg"
                 alt="Analytics"
                 className="w-[350px] h-[271px] sm:w-[380px] sm:h-[300px] 
                            md:w-[420px] md:h-[320px] object-contain 
                            opacity-100 -rotate-[0.12]"
+                width={420}
+                height={320}
               />
             </div>
           </div>
@@ -109,10 +112,12 @@ export const AnalyticSection = () => {
                 </ul>
                 {/* Right side image */}
                 <div className="flex justify-center md:justify-end w-full md:w-auto -mt-10 md:-mt-10">
-                  <img
+                  <Image
                     src='/oil-barrels-increasing.svg'
                     alt="Oil Barrels"
                     className="w-[240px] sm:w-[300px] md:w-[380px] lg:w-[430px] h-auto object-contain"
+                    width={430}
+                    height={250}
                   />
                 </div>
               </div>
@@ -143,10 +148,12 @@ export const AnalyticSection = () => {
             </p>
             <div className="flex flex-col sm:flex-row-reverse items-center justify-between gap-6 w-full">
               {/* Image */}
-              <img
+              <Image
                 src='/stock-graph.svg'
                 alt="Trading Chart on Tablet"
                 className="w-full sm:w-64 rounded-lg shadow-md"
+                width={420}
+                height={320}
               />
               <button
                 type="button"

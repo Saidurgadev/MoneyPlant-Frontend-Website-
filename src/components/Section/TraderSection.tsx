@@ -1,3 +1,4 @@
+import Image from "next/image";
 
 const traders = [
   {
@@ -36,16 +37,18 @@ export const TraderSection = () => {
               className="w-24 h-24 sm:w-28 sm:h-28 md:w-40 md:h-40 lg:w-56 lg:h-56 xl:w-72 xl:h-72 
                          rounded-full overflow-hidden shadow-lg"
             >
-              <img
+              <Image
                 src={img}
                 alt={`Trader ${index + 1}`}
                 className="w-full h-full object-cover"
+                width={288}
+                height={288}
               />
             </div>
           ))}
 
           {/* Center Image */}
-          <img
+          <Image
             src='/Subtract.svg'
             alt="Center Trader"
             className="absolute inset-0 m-auto 
@@ -61,7 +64,7 @@ export const TraderSection = () => {
           </h2>
           <p className="mt-4 text-secondary text-sm sm:text-base md:text-lg text-center lg:text-left">
             Lorem Ipsum is simply dummy text of the printing and typesetting
-            industry. Lorem Ipsum has been the industry's standard dummy text
+            industry. Lorem Ipsum has been the industry &apos;s standard dummy text
             ever since the 1500s.
           </p>
 
@@ -115,7 +118,7 @@ export const TraderSection = () => {
                 </div>
 
                 {/* Logo */}
-                <img
+                <Image
                   src='/tradingStar.png'
                   alt="Trader Logo"
                   className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 object-contain"

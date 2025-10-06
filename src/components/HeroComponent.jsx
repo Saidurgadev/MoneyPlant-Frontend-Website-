@@ -70,7 +70,7 @@ const HeroComponent = () => {
             onMouseLeave={() => setIsHoveredStart(false)}
           >
             Start Trading Now
-            <img
+            <Image
               src={getStartLogo}
               alt="Start Logo"
               className="ml-2 w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 lg:w-12 lg:h-12"
@@ -115,7 +115,7 @@ const HeroComponent = () => {
 
       {/* Globe Image */}
       <div className="absolute top-[465px] left-1/2 transform -translate-x-1/2 pointer-events-none opacity-60 max-w-[90vw] sm:w-[400px] md:w-[500px] lg:w-[656px] h-auto">
-        <img
+        <Image
           src={worldMap}
           alt="World"
           className="w-full h-auto object-contain"

@@ -43,7 +43,7 @@ const Analytics1 = () => {
                     className="flex items-center gap-[10px] w-[148px] h-[24px] font-semibold cursor-pointer hover:underline"
                     style={{ color: theme.listText }}
                   >
-                    <img
+                    <Image
                       src={star}
                       alt="star"
                       className="w-[17px] h-[17px] object-contain opacity-100"
@@ -55,7 +55,7 @@ const Analytics1 = () => {
 
               {/* Right side image */}
               <div className="flex justify-center md:justify-end w-full md:w-auto -mt-10 md:-mt-10">
-                <img
+                <Image
                   src={oilbarrels}
                   alt="Oil Barrels"
                   className="w-[240px] sm:w-[300px] md:w-[380px] lg:w-[430px] h-auto object-contain"
@@ -73,7 +73,7 @@ const Analytics1 = () => {
               color: theme.buttonText,
             }}
           >
-            <img
+            <Image
               src={swipeup}
               alt="Swipe Up"
               className="w-5 h-5 object-contain"
@@ -114,7 +114,7 @@ const Analytics1 = () => {
 
           <div className="flex flex-col sm:flex-row-reverse items-center sm:items-center justify-between gap-6 w-full">
             {/* Image */}
-            <img
+            <Image
               src={stockGraph}
               alt="Trading Chart on Tablet"
               className="w-full sm:w-64 rounded-lg shadow-md"
@@ -141,7 +141,7 @@ const Analytics1 = () => {
                 color: theme.buttonText,
               }}
             >
-              <img
+              <Image
                 src={swipeup}
                 alt="Swipe Up"
                 className="w-5 h-5 object-contain"

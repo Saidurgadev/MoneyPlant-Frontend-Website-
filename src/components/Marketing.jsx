@@ -86,7 +86,7 @@ const Marketing = () => {
 
           {/* Icons row */}
           <div className="flex justify-center lg:justify-start w-full max-w-[562px] h-[81px] mx-auto lg:mx-0">
-            <img
+            <Image
               src={socialIcons}
               alt="social icons"
               className="h-full w-auto"
@@ -96,7 +96,7 @@ const Marketing = () => {
 
         {/* Right image */}
         <div className="flex-1 flex justify-center lg:justify-end">
-          <img
+          <Image
             src={laptop}
             alt="Trading platform on laptop"
             className="w-full max-w-[787px] h-auto rounded-lg shadow-lg"

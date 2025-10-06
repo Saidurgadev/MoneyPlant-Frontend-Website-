@@ -29,7 +29,7 @@ const NewToTrading = () => {
     >
       {/* Left side - Image */}
       <div className="w-full md:w-1/2 flex justify-center mb-8 md:mb-0">
-        <img
+        <Image
           src={stockMarket}
           alt="Trading app on phone"
           className="rounded-3xl shadow-none max-w-[280px] sm:max-w-[360px] md:max-w-[480px] lg:max-w-[600px]  -mt-18 sm:-mt-28 md:-mt-42 lg:-mt-42 w-full"

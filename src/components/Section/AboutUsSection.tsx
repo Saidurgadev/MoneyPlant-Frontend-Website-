@@ -1,5 +1,6 @@
 "use client"
 import { motion } from "framer-motion";
+import Image from "next/image";
 import React from 'react'
 
 export const AboutUsSection = () => {
@@ -11,10 +12,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #FCDBE7, #FEE4ED, #FCDBE7)",
       overlayColor: "#FCDBE7",
       icon: (
-        <img
+        <Image
           src="/lowestSpreads.svg"
           alt="Lowest Spreads Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -25,10 +28,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #D4ECF5, #DFF2F9, #D4ECF5)",
       overlayColor: "#D4ECF5",
       icon: (
-        <img
+        <Image
           src="/balancedApproach.svg"
           alt="Balanced Approach Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -39,10 +44,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #FBE0C4, #FEF1E4, #FBE0C4)",
       overlayColor: "#FBE0C4",
       icon: (
-        <img
+        <Image
           src="/tradingAnalytics.svg"
           alt="Trading Analytics Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -53,10 +60,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #D2DCDB, #E1E8E7, #D2DCDB)",
       overlayColor: "#D2DCDB",
       icon: (
-        <img
+        <Image
           src="/transparency.svg"
           alt="Transparency Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -67,10 +76,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #FBE0C4, #FEF1E4, #FBE0C4)",
       overlayColor: "#FBE0C4",
       icon: (
-        <img
+        <Image
           src="/lowestSpreads.svg"
           alt="Investment Portfolio Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -81,10 +92,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #D2DCDB, #E1E8E7, #D2DCDB)",
       overlayColor: "#D2DCDB",
       icon: (
-        <img
+        <Image
           src='/lowestSpreads.svg'
           alt="Invest Easy Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -95,10 +108,12 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #FCDBE7, #FEE4ED, #FCDBE7)",
       overlayColor: "#FCDBE7",
       icon: (
-        <img
+        <Image
           src="/lowestSpreads.svg"
           alt="Zero Commission Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
@@ -109,24 +124,26 @@ export const AboutUsSection = () => {
       bgColor: "linear-gradient(135deg, #D4ECF5, #DFF2F9, #D4ECF5)",
       overlayColor: "#D4ECF5",
       icon: (
-        <img
+        <Image
           src="/lowestSpreads.svg"
           alt="Multilingual Support Icon"
           className="w-12 h-12 object-contain"
+          width={48}
+          height={48}
         />
       ),
     },
   ];
 
-  // Motion Variants
-  const cardVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: (i : any) => ({
-      opacity: 1,
-      y: 0,
-      transition: { delay: i * 0.15, duration: 0.6, ease: "easeOut" },
-    }),
-  };
+  // // Motion Variants
+  // const cardVariants = {
+  //   hidden: { opacity: 0, y: 50 },
+  //   visible: (i : any) => ({
+  //     opacity: 1,
+  //     y: 0,
+  //     transition: { delay: i * 0.15, duration: 0.6, ease: "easeOut" },
+  //   }),
+  // };
 
   return (
     <section className="py-12 px-4 sm:px-6 lg:px-20">

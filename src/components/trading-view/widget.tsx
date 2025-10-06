@@ -28,7 +28,6 @@ const Widget: React.FC<WidgetProps> = ({
                 script.src = scriptSRC;
                 script.async = true;
                 script.type = "text/javascript";
-
                 if (type === "Widget" || type === "MediumWidget") {
                     script.onload = () => {
                         if (typeof TradingView !== undefined) {

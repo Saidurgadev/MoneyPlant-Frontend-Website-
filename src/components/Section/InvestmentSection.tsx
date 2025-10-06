@@ -46,10 +46,12 @@ export const InvestmentSection = () => {
               >
                 {/* Icon Circle */}
                 <div className="flex items-center justify-center rounded-full bg-gray-800 border border-gray-700 w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 flex-shrink-0">
-                  <img
+                  <Image
                     src={step.icon}
                     alt={step.title}
                     className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain"
+                    width={80}
+                    height={80}
                   />
                 </div>
 

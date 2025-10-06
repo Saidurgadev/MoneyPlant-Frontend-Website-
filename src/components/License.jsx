@@ -34,7 +34,7 @@ const License = () => {
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="relative bg-white rounded-lg shadow-lg max-w-5xl w-full p-8 md:p-12">
         {/* Stamp Image */}
-        <img
+        <Image
           src={stampImage}
           alt="Stamp"
           className="
@@ -66,7 +66,7 @@ const License = () => {
 
           {/* Right Side - Logo */}
           <div className="flex-1 flex justify-center md:justify-end">
-            <img
+            <Image
               src={mwaliLogo}
               alt="Mwali Logo"
               className="w-[194px] h-[301px] object-contain"

@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { motion, AnimatePresence } from "framer-motion";
 import { ThemeToggler } from "./ui/theme-toggler";
+import Image from "next/image";
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -30,10 +31,12 @@ const Navbar: React.FC = () => {
         }`}
     >
       <div className="flex items-center flex-shrink-0">
-        <img
+        <Image
           src="/moneyplantLogo.svg"
           alt="MoneyPlant FX Logo"
           className="w-[130px] sm:w-[160px] md:w-[180px] h-auto"
+          width={180}
+          height={180}
         />
       </div>
       <div className="hidden lg:flex flex-1 justify-center font-medium text-sm xl:text-base gap-8">
