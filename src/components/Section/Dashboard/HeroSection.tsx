@@ -1,6 +1,6 @@
 import React from "react";
-import { StockIcon } from "../icons/StockIcon";
-import { Globe } from "../ui/globe";
+import { StockIcon } from "@/components/icons/StockIcon";
+import { Globe } from "@/components/ui/globe";
 export const HeroSection = () => {
     const features = [
         { value: "0%", label: "Commission" },

@@ -1,11 +1,9 @@
 import Image from "next/image";
 
 // 🔹 Reusable Button Component
-const ThemedButton = ({ label } : { label: string }) => {
+const ThemedButton = ({ label }: { label: string }) => {
   return (
-    <button
-      className="flex items-center justify-center font-normal shadow-md transition duration-300 rounded-[40px] w-[260px] h-[70px] border border-primary hover:border-secondary bg-secondary hover:bg-primary text-button-text"
-    >
+    <button className="flex items-center justify-center font-normal shadow-md transition duration-300 rounded-[40px] w-[260px] h-[70px] border border-primary hover:border-secondary bg-secondary hover:bg-primary text-button-text">
       {label}
     </button>
   );
@@ -17,7 +15,7 @@ export const LicenseSection = () => {
       <div className="relative bg-white rounded-lg shadow-lg max-w-5xl w-full p-8 md:p-12">
         {/* Stamp Image */}
         <Image
-          src='/stamp.svg'
+          src="/stamp.svg"
           alt="Stamp"
           className="
             absolute hidden md:block
@@ -51,7 +49,7 @@ export const LicenseSection = () => {
           {/* Right Side - Logo */}
           <div className="flex-1 flex justify-center md:justify-end">
             <Image
-              src='/mwali.svg'
+              src="/mwali.svg"
               alt="Mwali Logo"
               className="w-[194px] h-[301px] object-contain"
               width={194}
@@ -62,7 +60,7 @@ export const LicenseSection = () => {
 
         {/* Bottom Buttons */}
         <div className="flex flex-wrap justify-center gap-4 mt-10">
-          <ThemedButton label="Download Our License"  />
+          <ThemedButton label="Download Our License" />
           <ThemedButton label="Lookup Our License" />
           <ThemedButton label="Verify License" />
         </div>

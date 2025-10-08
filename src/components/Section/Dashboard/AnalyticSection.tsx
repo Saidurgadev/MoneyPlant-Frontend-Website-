@@ -1,6 +1,6 @@
 import React from "react";
-import { HandUpIcon } from "../icons/HandUpIcon";
-import { StarIcon } from "../icons/StarIcon";
+import { HandUpIcon } from "@/components/icons/HandUpIcon";
+import { StarIcon } from "@/components/icons/StarIcon";
 import Image from "next/image";
 export const AnalyticSection = () => {
   const marketCategories = [
@@ -12,9 +12,7 @@ export const AnalyticSection = () => {
   return (
     <>
       {/* Top Section */}
-      <section
-        className="py-16 px-6 md:px-16 lg:px-32 text-heading"
-      >
+      <section className="py-16 px-6 md:px-16 lg:px-32 text-heading">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center md:items-start gap-12">
           {/* Left Side */}
           <div className="md:w-1/2 mt-6 sm:mt-10 md:mt-16">
@@ -37,21 +35,10 @@ export const AnalyticSection = () => {
           </div>
           {/* Right Side Card */}
           <div
-            className="w-full max-w-[639px] min-h-[682px] rounded-[40px] 
+            className="w-full max-w-[520px] min-h-[520px] rounded-[40px] 
                        border border-gray-200 dark:border-gray-700 
                        dark:bg-gray-900 p-6 sm:p-8 lg:p-10 shadow-lg flex flex-col bg-primary-1"
           >
-            {/* <h3
-              className="max-w-[536px] w-full text-2xl sm:text-3xl md:text-4xl 
-                         font-bold font-cabinetGrotesk 
-                         text-gray-900 dark:text-white 
-                         leading-[40px] sm:leading-[44px] md:leading-[48px] 
-                         tracking-normal mb-4"
-              style={{ color: theme.boxText }}
-            >
-              Lorem Ipsum is simply dummy text of the printing and typesetting
-              industry
-            </h3> */}
             <p
               className="max-w-[579px] w-full dark:text-gray-300 
                          text-base sm:text-lg md:text-xl font-normal font-inter 
@@ -98,7 +85,7 @@ export const AnalyticSection = () => {
               </p>
               <div className="flex flex-col md:flex-row items-center md:items-start justify-between gap-6 md:gap-10 w-full">
                 {/* Left side list */}
-                <ul className="w-full md:w-auto flex flex-col justify-between gap-4 sm:gap-5">
+                <ul className="w-full md:w-auto flex flex-col justify-between gap-4 sm:gap-5   text-gray-600">
                   {marketCategories.map(({ label }) => (
                     <li
                       key={label}
@@ -113,7 +100,7 @@ export const AnalyticSection = () => {
                 {/* Right side image */}
                 <div className="flex justify-center md:justify-end w-full md:w-auto -mt-10 md:-mt-10">
                   <Image
-                    src='/oil-barrels-increasing.svg'
+                    src="/oil-barrels-increasing.svg"
                     alt="Oil Barrels"
                     className="w-[240px] sm:w-[300px] md:w-[380px] lg:w-[430px] h-auto object-contain"
                     width={430}
@@ -149,7 +136,7 @@ export const AnalyticSection = () => {
             <div className="flex flex-col sm:flex-row-reverse items-center justify-between gap-6 w-full">
               {/* Image */}
               <Image
-                src='/stock-graph.svg'
+                src="/stock-graph.svg"
                 alt="Trading Chart on Tablet"
                 className="w-full sm:w-64 rounded-lg shadow-md"
                 width={420}
@@ -160,7 +147,7 @@ export const AnalyticSection = () => {
                 className="inline-flex items-center justify-center w-[233px] h-[64px] 
                            gap-[10px] text-white font-[500] text-[16px] leading-[20px] 
                            rounded-[40px] px-[30px] py-[16px] shadow-md transition 
-                           font-[Cabinet Grotesk Variable] whitespace-nowrap border border-secondary bg-primary text-button-text"
+                           font-[Cabinet Grotesk Variable] whitespace-nowrap border border-secondary bg-primary text-button-text mt-40"
               >
                 <HandUpIcon />
                 Start Copy Trading

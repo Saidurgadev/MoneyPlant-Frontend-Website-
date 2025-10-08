@@ -54,6 +54,8 @@ export const TraderSection = () => {
             className="absolute inset-0 m-auto 
                        w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 lg:w-48 lg:h-48 xl:w-72 xl:h-72 
                        rounded-full  object-cover"
+                       width={80}
+                       height={80}
           />
         </div>
 
@@ -122,6 +124,8 @@ export const TraderSection = () => {
                   src='/tradingStar.png'
                   alt="Trader Logo"
                   className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 object-contain"
+                  width={100}
+                  height={100}
                 />
               </div>
             ))}

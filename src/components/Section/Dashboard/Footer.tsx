@@ -17,7 +17,7 @@ const Footer = () => {
             <h3 className="font-['Cabinet_Grotesk_Variable] font-bold text-2xl md:text-3xl xl:text-[32px] leading-[100%] mb-4 text-primary">
               Company Information:
             </h3>
-            <p className="text-base md:text-lg text-secondary leading-relaxed">
+            <p className="text-base md:text-lg text-box-text leading-relaxed">
               This website (www.moneyplantfx.com) is operated by Moneyplant FX
               LTD, a company registered under the laws of Comoros Union with the
               company registered number HT00324030 and registered address at
@@ -30,7 +30,7 @@ const Footer = () => {
             <h3 className="font-['Cabinet_Grotesk_Variable] font-bold text-2xl md:text-3xl xl:text-[32px] leading-[100%] mb-4 text-primary">
               Risk Warning:
             </h3>
-            <p className="text-base md:text-lg text-secondary leading-relaxed">
+            <p className="text-base md:text-lg text-box-text leading-relaxed">
               Trading in Forex/CFDs and other derivatives is highly speculative
               and involves a high level of risk. You may lose your entire
               capital. These products may not be suitable for everyone and you
@@ -47,7 +47,7 @@ const Footer = () => {
             <h3 className="font-['Cabinet_Grotesk_Variable] font-bold text-2xl md:text-3xl xl:text-[32px] leading-[100%] mb-4 text-primary">
               Regional Restrictions:
             </h3>
-            <p className="text-base md:text-lg text-secondary leading-relaxed">
+            <p className="text-base md:text-lg text-box-text leading-relaxed">
               Forex Trading are not allowed in some countries, before investing
               your money, make sure whether your country is allowing this or
               not. Moneyplant FX LTD does not provide services for
@@ -60,10 +60,10 @@ const Footer = () => {
           </div>
         </div>
 
-      {/* Right Content (1/4) */}
+        {/* Right Content (1/4) */}
         <div className="lg:col-span-1 flex justify-center lg:justify-end px-6 md:px-12 lg:px-0">
           <Image
-            src='/exchangeTrading.svg'
+            src="/exchangeTrading.svg"
             alt="Disclaimer Illustration"
             className="object-contain opacity-100 
                        w-[250px] sm:w-[320px] md:w-[380px] lg:w-[420px] xl:w-[462px] 
