@@ -44,7 +44,7 @@ const Navbar: React.FC = () => {
         { label: "Energy", href: "/market-to-trade/energy" },
         { label: "Indices", href: "/market-to-trade/indices" },
         { label: "Shares", href: "/market-to-trade/shares" },
-         { label: "Dummy", href: "/market-to-trade/dummy" },
+        
       ],
     },
     {
@@ -57,7 +57,7 @@ const Navbar: React.FC = () => {
     },
     { label: "News and Promos", href: "/news" },
     { label: "Blog", href: "/blog" },
-    { label: "Contact us", href: "/contact" },
+    { label: "Contact us", href: "/contact-us" },
   ];
 
   useEffect(() => {
@@ -152,7 +152,6 @@ const Navbar: React.FC = () => {
             onMouseEnter={() => item.submenu && setHoveredItem(item.label)}
             onMouseLeave={() => setHoveredItem(null)}
           >
-           
             <Link
               href={item.href || "#"}
               className="cursor-pointer transition-colors duration-300 text-subtext hover:text-primary flex items-center gap-1"
@@ -172,18 +171,18 @@ const Navbar: React.FC = () => {
             <AnimatePresence>
               {item.submenu && hoveredItem === item.label && (
                 <motion.div
-                  className="absolute top-full left-1/2 -translate-x-1/2 mt-2 min-w-[200px] bg-color-background border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg overflow-hidden z-50"
+                  className="absolute top-full left-1/2 -translate-x-1/2 mt-2 min-w-[200px] bg-white dark:bg-neutral-900 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg overflow-hidden z-50"
                   initial="hidden"
                   animate="visible"
                   exit="exit"
-                  variants={dropdownVariants}
+                  variants={dropdownVariants as any}
                 >
                   <div className="py-2">
                     {item.submenu.map((subItem, index) => (
                       <Link
                         key={index}
                         href={subItem.href}
-                        className="block px-4 py-2.5 text-sm text-subtext hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-primary transition-colors duration-200"
+                        className="block px-4 py-2.5 text-sm text-black dark:text-black hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-primary transition-colors duration-200"
                       >
                         {subItem.label}
                       </Link>
@@ -224,7 +223,7 @@ const Navbar: React.FC = () => {
             {navItems.map((item, i) => (
               <div key={i} className="w-full px-6">
                 <div
-                  className="cursor-pointer w-full text-center flex items-center justify-center gap-2 transition-colors duration-300 text-subtext hover:text-primary"
+                  className="cursor-pointer w-full text-center flex items-center justify-center gap-2 transition-colors duration-300 text-black hover:text-primary"
                   onClick={() =>
                     handleMobileItemClick(item.label, !!item.submenu, item.href)
                   }
@@ -244,18 +243,18 @@ const Navbar: React.FC = () => {
                 <AnimatePresence>
                   {item.submenu && expandedMobileItem === item.label && (
                     <motion.div
-                      className="overflow-hidden"
+                      className="overflow-hidden bg-white dark:bg-neutral-900 rounded-md"
                       initial="hidden"
                       animate="visible"
                       exit="exit"
-                      variants={mobileSubmenuVariants}
+                      variants={mobileSubmenuVariants as any}
                     >
                       <div className="mt-3 space-y-2">
                         {item.submenu.map((subItem, subIndex) => (
                           <Link
                             key={subIndex}
                             href={subItem.href}
-                            className="block text-sm text-subtext hover:text-primary transition-colors duration-200 text-center py-2"
+                            className="block text-sm text-black hover:text-primary transition-colors duration-200 text-center py-2"
                             onClick={() => {
                               setIsOpen(false);
                               setExpandedMobileItem(null);
