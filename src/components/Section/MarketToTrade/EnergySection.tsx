@@ -1,9 +1,6 @@
 // ForexTradingComponent.tsx
 import React from "react";
 import Image from "next/image";
-import FaqAccordion from "./FaqAccordion";
-
-
 
 // Currency pair type
 interface CurrencyPair {
@@ -80,38 +77,38 @@ const FeatureCard: React.FC<{ text: string; icon: React.ReactNode }> = ({
 );
 
 // Currency Table
-const CurrencyTable: React.FC<{ data: CurrencyPair[] }> = ({ data }) => (
-  <div className="w-full lg:w-1/2 p-2">
-    <div
-      className="grid grid-cols-2 text-center text-sm font-semibold uppercase py-3 rounded-t-lg"
-      style={{ color: "var(--heading-color)", backgroundColor: "var(--card)" }}
-    >
-      <div>SYMBOL</div>
-      <div>MINIMUM TRADE SIZE</div>
-    </div>
-    <div
-      style={{ borderColor: "var(--border)" }}
-      className="border border-t-0 rounded-b-lg"
-    >
-      {data.map((pair, index) => (
-        <div
-          key={pair.symbol}
-          className={`grid grid-cols-2 text-center py-2 text-sm ${
-            index % 2 === 0 ? "" : ""
-          }`}
-          style={{
-            color: "var(--list-text-color)",
-            backgroundColor:
-              index % 2 === 0 ? "var(--background)" : "var(--card)",
-          }}
-        >
-          <div>{pair.symbol}</div>
-          <div>{pair.minTradeSize.toFixed(2)}</div>
-        </div>
-      ))}
-    </div>
-  </div>
-);
+// const CurrencyTable: React.FC<{ data: CurrencyPair[] }> = ({ data }) => (
+//   <div className="w-full lg:w-1/2 p-2">
+//     <div
+//       className="grid grid-cols-2 text-center text-sm font-semibold uppercase py-3 rounded-t-lg"
+//       style={{ color: "var(--heading-color)", backgroundColor: "var(--card)" }}
+//     >
+//       <div>SYMBOL</div>
+//       <div>MINIMUM TRADE SIZE</div>
+//     </div>
+//     <div
+//       style={{ borderColor: "var(--border)" }}
+//       className="border border-t-0 rounded-b-lg"
+//     >
+//       {data.map((pair, index) => (
+//         <div
+//           key={pair.symbol}
+//           className={`grid grid-cols-2 text-center py-2 text-sm ${
+//             index % 2 === 0 ? "" : ""
+//           }`}
+//           style={{
+//             color: "var(--list-text-color)",
+//             backgroundColor:
+//               index % 2 === 0 ? "var(--background)" : "var(--card)",
+//           }}
+//         >
+//           <div>{pair.symbol}</div>
+//           <div>{pair.minTradeSize.toFixed(2)}</div>
+//         </div>
+//       ))}
+//     </div>
+//   </div>
+// );
 
 // Main Forex Section
 const PreciusMetalsSection: React.FC = () => {
@@ -170,7 +167,9 @@ const PreciusMetalsSection: React.FC = () => {
             <div className="space-y-3">
               <p className="text-xl font-semibold text-gray-800">CRUDE(CL)</p>
               <p className="text-xl font-semibold text-gray-800">BRENT(BR)</p>
-                <p className="text-xl font-semibold text-gray-800">NATURAL GAS(NG)</p>
+              <p className="text-xl font-semibold text-gray-800">
+                NATURAL GAS(NG)
+              </p>
             </div>
           </div>
 
@@ -184,7 +183,9 @@ const PreciusMetalsSection: React.FC = () => {
             </h2>
             <div className="space-y-3">
               <p className="text-xl font-semibold text-gray-800">Crude oil</p>
-              <p className="text-xl font-semibold text-gray-800">Brent crude oil</p>
+              <p className="text-xl font-semibold text-gray-800">
+                Brent crude oil
+              </p>
               <p className="text-xl font-semibold text-gray-800">Natural Gas</p>
             </div>
           </div>
@@ -204,12 +205,12 @@ const PreciusMetalsSection: React.FC = () => {
               <p className="text-xl font-semibold text-gray-800">
                 $1000 per 1 Lot
               </p>
-               <p className="text-xl font-semibold text-gray-800">
+              <p className="text-xl font-semibold text-gray-800">
                 $1000 per 1 Lot
               </p>
             </div>
           </div>
-            <div className="bg-white p-6 shadow-lg rounded-xl">
+          <div className="bg-white p-6 shadow-lg rounded-xl">
             <h2
               className="text-lg font-bold mb-4 "
               style={{ color: "var(--primary-color)" }}
@@ -217,22 +218,13 @@ const PreciusMetalsSection: React.FC = () => {
               Minimum lot
             </h2>
             <div className="space-y-3">
-              <p className="text-xl font-semibold text-gray-800">
-               0.01
-              </p>
-              <p className="text-xl font-semibold text-gray-800">
-              0.01
-              </p>
-               <p className="text-xl font-semibold text-gray-800">
-               0.01
-              </p>
+              <p className="text-xl font-semibold text-gray-800">0.01</p>
+              <p className="text-xl font-semibold text-gray-800">0.01</p>
+              <p className="text-xl font-semibold text-gray-800">0.01</p>
             </div>
           </div>
         </div>
         {/* ---------------------------------- */}
-   
-
-
       </div>
     </div>
   );

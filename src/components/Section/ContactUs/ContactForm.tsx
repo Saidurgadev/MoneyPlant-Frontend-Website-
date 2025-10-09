@@ -115,7 +115,7 @@ export const ContactForm: React.FC = () => {
               </span>
             )}
           </div>
-        
+
           <div className="flex flex-col">
             <input
               {...register("mobile")}

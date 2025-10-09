@@ -221,10 +221,10 @@ const PreciusMetalsSection: React.FC = () => {
               <p>Why should I invest in precious metals trading?</p>
             </div>
             <p className="text-gray-700 text-base leading-relaxed pl-4">
-              There are multiple reasons why you should join the bandwagon of
+              {`There are multiple reasons why you should join the bandwagon of
               precious metals trading. Investors across the world call metal
               trading a **'Safe Haven'** as precious metals allow traders to
-              hedge their investments against all kinds of market movements.
+              hedge their investments against all kinds of market movements.`}
             </p>
             <p className="text-gray-700 text-base leading-relaxed mt-3 pl-4">
               Be it Gold, Silver or other (Platinum group metals), they are one

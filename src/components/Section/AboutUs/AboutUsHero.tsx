@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 const AboutUsHero: React.FC = () => {
   return (
@@ -30,9 +31,9 @@ const AboutUsHero: React.FC = () => {
         >
           <ol className="inline-flex space-x-2 justify-center">
             <li>
-              <a href="/" className="hover:underline">
+              <Link href="/" className="hover:underline">
                 Home
-              </a>
+              </Link>
             </li>
             <li
               aria-current="page"

@@ -32,7 +32,7 @@ const AnimatedText = ({ text }: { text: string }) => {
       {letters.map((letter, i) => (
         <motion.span
           key={i}
-          variants={child}
+          variants={child as any}
           style={{ display: "inline-block" }}
         >
           {letter === " " ? "\u00A0" : letter} {/* preserve spaces */}

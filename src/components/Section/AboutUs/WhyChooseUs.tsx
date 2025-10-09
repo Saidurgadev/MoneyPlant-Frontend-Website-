@@ -1,34 +1,63 @@
+import Image from "next/image";
 import React from "react";
 
 const features = [
   {
     icon: (
-      <img src="/tradingIcon.png" alt="Feature Icon" className="w-10 h-10" />
+      <Image
+        src="/tradingIcon.png"
+        alt="Feature Icon"
+        className="w-10 h-10"
+        width={100}
+        height={100}
+      />
     ),
     title: "Offering Competitive Spreads",
   },
   {
     icon: (
-      <img src="/clientFunds.png" alt="Feature Icon" className="w-10 h-10" />
+      <Image
+        src="/clientFunds.png"
+        alt="Feature Icon"
+        className="w-10 h-10"
+        width={100}
+        height={100}
+      />
     ),
     title: "Safety of Client Funds",
   },
   {
-    icon: <img src="/ultraFast.png" alt="Feature Icon" className="w-10 h-10" />,
+    icon: (
+      <Image
+        src="/ultraFast.png"
+        alt="Feature Icon"
+        className="w-10 h-10"
+        width={100}
+        height={100}
+      />
+    ),
     title: "Ultra Fast Execution",
   },
   {
     icon: (
-      <img src="/metaTrader.png" alt="Feature Icon" className="w-10 h-10" />
+      <Image
+        src="/metaTrader.png"
+        alt="Feature Icon"
+        className="w-10 h-10"
+        width={100}
+        height={100}
+      />
     ),
     title: "New & Improved MetaTrader",
   },
   {
     icon: (
-      <img
+      <Image
         src="/referringFriends.png"
         alt="Feature Icon"
         className="w-10 h-10"
+        width={100}
+        height={100}
       />
     ),
     title: "Earn Money by Referring Friends",
@@ -53,7 +82,11 @@ const WhyChooseUs: React.FC = () => {
         </h2>
 
         <p
-          style={{ color: "var(--subtext-color)", fontWeight: "normal",fontSize:"20px" }}
+          style={{
+            color: "var(--subtext-color)",
+            fontWeight: "normal",
+            fontSize: "20px",
+          }}
           className="max-w-3xl mx-auto"
         >
           We have a well developed and diverse set of offerings that will enable

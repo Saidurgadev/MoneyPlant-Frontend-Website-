@@ -1,12 +1,15 @@
+import Image from "next/image";
 import React from "react";
 
 const highlightsData = [
   {
     icon: (
-      <img
+      <Image
         src="/ChallengeBar.svg"
         alt="Challenge Bar Icon"
         className="w-8 h-8"
+        width={100}
+        height={100}
       />
     ),
     title: "15% Performance Reward in Challenge Phase",
@@ -14,31 +17,71 @@ const highlightsData = [
       "The only trading prop firm that offers a 15% performance reward from the Challenge Phase rewards.",
   },
   {
-    icon: <img src="/loadingicon.svg" alt="loadingicon" className="w-8 h-8" />,
+    icon: (
+      <Image
+        src="/loadingicon.svg"
+        alt="loadingicon"
+        className="w-8 h-8"
+        width={100}
+        height={100}
+      />
+    ),
     title: "No Time Limits",
     description:
       "FundedNext puts traders in control, providing full trading freedom with no time limits to worry about.",
   },
   {
-    icon: <img src="/news.svg" alt="newsIcon" className="w-8 h-8" />,
+    icon: (
+      <Image
+        src="/news.svg"
+        alt="newsIcon"
+        className="w-8 h-8"
+        width={100}
+        height={100}
+      />
+    ),
     title: "Daily News Trading",
     description:
       "Make rewards quickly by utilizing big market movements when a high-impact news is announced.",
   },
   {
-    icon: <img src="/arrowup.svg" alt="arrowupIcon" className="w-8 h-8" />,
+    icon: (
+      <Image
+        src="/arrowup.svg"
+        alt="arrowupIcon"
+        className="w-8 h-8"
+        width={100}
+        height={100}
+      />
+    ),
     title: "Competitive Spreads & High Leverage",
     description:
       "With spreads starting from 0.0 pips and a leverage of up to 1:100, FundedNext gives traders an unmatched trading experience.",
   },
   {
-    icon: <img src="/reset.svg" alt="resetIcon" className="w-8 h-8" />,
+    icon: (
+      <Image
+        src="/reset.svg"
+        alt="resetIcon"
+        className="w-8 h-8"
+        width={100}
+        height={100}
+      />
+    ),
     title: "Reset",
     description:
       "Reset your account to restart your trading journey, even if you've violated any rules.",
   },
   {
-    icon: <img src="/rewards.svg" alt="rewardsIcon" className="w-8 h-8" />,
+    icon: (
+      <Image
+        src="/rewards.svg"
+        alt="rewardsIcon"
+        className="w-8 h-8"
+        width={100}
+        height={100}
+      />
+    ),
     title: "Monthly Competition",
     description:
       "FundedNext hosts free monthly competitions where you can compete for exclusive rewards.",
@@ -76,16 +119,26 @@ const HighLights: React.FC = () => {
               Power up your trading success with FundedNext & get maximum
               reward.
             </p> */}
-            <p style={{ color: "var(--subtext-color)", fontWeight: "bold" , fontSize: "1.1rem" }}>
-  Power up your trading success with FundedNext & get maximum reward.
-</p>
-
+            <p
+              style={{
+                color: "var(--subtext-color)",
+                fontWeight: "bold",
+                fontSize: "1.1rem",
+              }}
+            >
+              Power up your trading success with FundedNext & get maximum
+              reward.
+            </p>
           </div>
 
           {/* Second div: Bullet Points */}
           <div>
             <div
-              style={{ color: "var(--list-text-color)" , fontWeight: "bold", fontSize: "1.25rem" }}
+              style={{
+                color: "var(--list-text-color)",
+                fontWeight: "bold",
+                fontSize: "1.25rem",
+              }}
               className="text-sm uppercase mb-4"
             >
               There is more -
@@ -114,7 +167,12 @@ const HighLights: React.FC = () => {
                       strokeLinejoin="round"
                     />
                   </svg>
-                  <span style={{ color: "var(--list-text-color)", fontSize: "1.25rem" }}>
+                  <span
+                    style={{
+                      color: "var(--list-text-color)",
+                      fontSize: "1.25rem",
+                    }}
+                  >
                     {point}
                   </span>
                 </li>
@@ -141,14 +199,25 @@ const HighLights: React.FC = () => {
 
               {/* Title */}
               <h3
-                style={{ color: "var(--heading-color)", fontWeight: "bold", fontSize: "1.25rem"  }}
+                style={{
+                  color: "var(--heading-color)",
+                  fontWeight: "bold",
+                  fontSize: "1.25rem",
+                }}
                 className="text-lg font-semibold mb-2"
               >
                 {title}
               </h3>
 
               {/* Description */}
-              <p style={{ color: "var(--subtext-color)", fontWeight: "bold", fontSize: "1rem"  }} className="text-sm">
+              <p
+                style={{
+                  color: "var(--subtext-color)",
+                  fontWeight: "bold",
+                  fontSize: "1rem",
+                }}
+                className="text-sm"
+              >
                 {description}
               </p>
             </div>

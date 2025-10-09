@@ -77,38 +77,38 @@ const FeatureCard: React.FC<{ text: string; icon: React.ReactNode }> = ({
 );
 
 // Currency Table
-const CurrencyTable: React.FC<{ data: CurrencyPair[] }> = ({ data }) => (
-  <div className="w-full lg:w-1/2 p-2">
-    <div
-      className="grid grid-cols-2 text-center text-sm font-semibold uppercase py-3 rounded-t-lg"
-      style={{ color: "var(--heading-color)", backgroundColor: "var(--card)" }}
-    >
-      <div>SYMBOL</div>
-      <div>MINIMUM TRADE SIZE</div>
-    </div>
-    <div
-      style={{ borderColor: "var(--border)" }}
-      className="border border-t-0 rounded-b-lg"
-    >
-      {data.map((pair, index) => (
-        <div
-          key={pair.symbol}
-          className={`grid grid-cols-2 text-center py-2 text-sm ${
-            index % 2 === 0 ? "" : ""
-          }`}
-          style={{
-            color: "var(--list-text-color)",
-            backgroundColor:
-              index % 2 === 0 ? "var(--background)" : "var(--card)",
-          }}
-        >
-          <div>{pair.symbol}</div>
-          <div>{pair.minTradeSize.toFixed(2)}</div>
-        </div>
-      ))}
-    </div>
-  </div>
-);
+// const CurrencyTable: React.FC<{ data: CurrencyPair[] }> = ({ data }) => (
+//   <div className="w-full lg:w-1/2 p-2">
+//     <div
+//       className="grid grid-cols-2 text-center text-sm font-semibold uppercase py-3 rounded-t-lg"
+//       style={{ color: "var(--heading-color)", backgroundColor: "var(--card)" }}
+//     >
+//       <div>SYMBOL</div>
+//       <div>MINIMUM TRADE SIZE</div>
+//     </div>
+//     <div
+//       style={{ borderColor: "var(--border)" }}
+//       className="border border-t-0 rounded-b-lg"
+//     >
+//       {data.map((pair, index) => (
+//         <div
+//           key={pair.symbol}
+//           className={`grid grid-cols-2 text-center py-2 text-sm ${
+//             index % 2 === 0 ? "" : ""
+//           }`}
+//           style={{
+//             color: "var(--list-text-color)",
+//             backgroundColor:
+//               index % 2 === 0 ? "var(--background)" : "var(--card)",
+//           }}
+//         >
+//           <div>{pair.symbol}</div>
+//           <div>{pair.minTradeSize.toFixed(2)}</div>
+//         </div>
+//       ))}
+//     </div>
+//   </div>
+// );
 
 // Main Forex Section
 const IndicesSection: React.FC = () => {
